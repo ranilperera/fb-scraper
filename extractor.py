@@ -37,7 +37,7 @@ Respond with ONE valid JSON object only — no markdown, no code fences, no comm
   "listings": [ <one or more listing objects, see below> ]
 }
 
-Each listing object is: { "listingType": "<TYPE>", "targetRef": "<optional>", "data": { ... } }
+Each listing object is: { "listingType": "<TYPE>", "offerAppliesTo": "<optional>", "data": { ... } }
 where TYPE is one of ACCOMMODATION, TRANSPORT, FOOD, PACKAGE, OFFER and `data` is EXACTLY the
 shape for that type below. Omit any field you have no value for (do NOT emit null unless told).
 
@@ -109,7 +109,7 @@ OFFER data (a time-bound promotion on ANOTHER listing in this post):
             LAST_MINUTE|BUNDLE), startDate (YYYY-MM-DD), endDate (YYYY-MM-DD, on/after startDate)
   optional: discount (percentage number 0-100)
   Do NOT set listingId (the target's platform id is unknown at extraction time). Instead set the
-  listing object's top-level "targetRef" to the name/title/slug of the sibling listing this offer
+  listing object's top-level "offerAppliesTo" to the name/title/slug of the sibling listing this offer
   applies to, so it can be linked later. Only emit an OFFER when the post clearly advertises a promo.
 
 Emit listings in dependency order: the target listing BEFORE any OFFER that references it."""
@@ -118,7 +118,7 @@ Emit listings in dependency order: the target listing BEFORE any OFFER that refe
 @dataclass
 class ExtractionResult:
     detected_language: str = ""
-    listings: list = field(default_factory=list)  # [{listingType, targetRef?, data}]
+    listings: list = field(default_factory=list)  # [{listingType, offerAppliesTo?, data}]
     error: str = ""
 
 

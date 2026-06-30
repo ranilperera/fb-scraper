@@ -226,10 +226,10 @@ def validate_offer(d):
         _required(errors, d, f)
 
     # listingId references an existing platform listing. The submission layer is not
-    # yet live, so imports won't have a real id — we link via targetRef instead and
+    # yet live, so imports won't have a real id — we link via offerAppliesTo instead and
     # warn rather than error.
     if not d.get("listingId"):
-        warnings.append("listingId unset - resolve to the target's platform id before submitting (see targetRef)")
+        warnings.append("listingId unset - resolve to the target's platform id before submitting (see offerAppliesTo)")
 
     start, end = _parse_date(d.get("startDate")), _parse_date(d.get("endDate"))
     if d.get("startDate") and start is None:

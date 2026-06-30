@@ -18,7 +18,7 @@ The model classifies and routes each:
 | `TRANSPORT` | 8.2 | category/description required |
 | `FOOD` | 8.3 | client-supplied `slug`; food tours, cooking classes, dining |
 | `PACKAGE` | 8.4 | multi-day tours; money fields are digit-strings (`"890"`) |
-| `OFFER` | 8.5 | a promo on another listing; links to its target via `targetRef` (see below) |
+| `OFFER` | 8.5 | a promo on another listing; links to its target via `offerAppliesTo` (see below) |
 
 ## How it works
 
@@ -35,7 +35,7 @@ main.py       wraps each listing with source tracking, validates, writes one bat
   link). The Accommodation API requires lat/long, so records without them are flagged with a
   validation **warning** for manual fill before submission.
 - **Offers** can't carry a platform `listingId` yet (the import layer isn't live), so each Offer
-  records a `targetRef` pointing at its sibling listing in the same batch, to be resolved later.
+  records an `offerAppliesTo` pointing at its sibling listing in the same batch, to be resolved later.
 - Everything is a **Draft**. Nothing is published, and no owner IDs are invented — only the
   real-world business name is captured (`owner.businessName`) for later account mapping.
 
@@ -82,7 +82,7 @@ Its shape (see `sample_output.json` for a full example):
       "listingType": "ACCOMMODATION",
       "source":  { "sourceType": "FACEBOOK", "sourceUrl": "...", "importedAt": "..." },
       "owner":   { "businessName": "Fortaleza Boutique Hotel" },
-      "targetRef": null,                 // set on OFFER records, pointing at the sibling listing
+      "offerAppliesTo": null,            // set on OFFER records, pointing at the sibling listing
       "data":    { /* exact Section 8 shape for this listingType */ },
       "validation": { "ok": true, "errors": [], "warnings": [] }
     }
@@ -91,7 +91,7 @@ Its shape (see `sample_output.json` for a full example):
 ```
 
 `data` matches the live API contract and can be submitted as-is once the import endpoints exist.
-The wrapper fields (`externalId`, `source`, `owner`, `targetRef`, `validation`) are the
+The wrapper fields (`externalId`, `source`, `owner`, `offerAppliesTo`, `validation`) are the
 source-tracking and review metadata the spec (§11) says to retain now and submit later.
 
 ## Validation

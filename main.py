@@ -105,8 +105,8 @@ async def run(url: str, output_dir: Path, max_images: int):
             },
             # Real-world owner to be mapped to an account separately (§5 — never invent IDs).
             "owner": {"businessName": post.page_name or None},
-            # Offers link to their sibling by targetRef until platform listingIds exist (§8.5/§10).
-            "targetRef": listing.get("targetRef"),
+            # Offers link to their sibling by offerAppliesTo until platform listingIds exist (§8.5/§10).
+            "offerAppliesTo": listing.get("offerAppliesTo"),
             "data": data,
             "validation": verdict,
         }
