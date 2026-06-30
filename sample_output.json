@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "sourceType": "FACEBOOK",
+    "sourceUrl": "https://www.facebook.com/FortalezaGalle/posts/123456",
+    "pageName": "Fortaleza Boutique Hotel",
+    "postTimestamp": "June 15 at 10:30 AM",
+    "imageUrls": [
+      "https://scontent.fb/courtyard.jpg",
+      "https://scontent.fb/room1.jpg"
+    ],
+    "detectedLanguage": "English",
+    "importedAt": "2026-06-30T09:15:00+00:00",
+    "status": "DRAFT",
+    "specVersion": "1.0",
+    "summary": {
+      "total": 2,
+      "ok": 2,
+      "with_errors": 0,
+      "with_warnings": 1,
+      "by_type": {
+        "ACCOMMODATION": 1,
+        "OFFER": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "externalId": "fb-fortaleza-boutique-hotel-71ccf9c42418",
+      "listingType": "ACCOMMODATION",
+      "source": {
+        "sourceType": "FACEBOOK",
+        "sourceUrl": "https://www.facebook.com/FortalezaGalle/posts/123456",
+        "importedAt": "2026-06-30T09:15:00+00:00"
+      },
+      "owner": {
+        "businessName": "Fortaleza Boutique Hotel"
+      },
+      "targetRef": null,
+      "data": {
+        "name": "Fortaleza Boutique Hotel",
+        "city": "Galle",
+        "address": "12 Church Street, Galle Fort",
+        "type": "BOUTIQUE_HOTELS",
+        "region": "SOUTH_COAST",
+        "priceRange": "MID_RANGE",
+        "description": "A restored Dutch-era mansion in Galle Fort.",
+        "latitude": 6.0271,
+        "longitude": 80.217,
+        "includedGlobal": [
+          "Free WiFi",
+          "Tropical breakfast"
+        ],
+        "notIncludedGlobal": [
+          "Airport transfers"
+        ],
+        "amenities": [
+          "Free WiFi",
+          {
+            "key": "pool",
+            "label": "Pool",
+            "category": "facilities"
+          }
+        ],
+        "rooms": [
+          {
+            "name": "Deluxe Double",
+            "capacityAdults": 2,
+            "basePrice": 120,
+            "offerPrice": 99,
+            "currency": "USD",
+            "images": [
+              {
+                "url": "https://scontent.fb/room1.jpg"
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "https://scontent.fb/courtyard.jpg",
+            "alt": "Courtyard",
+            "caption": "Central courtyard",
+            "isPrimary": true,
+            "sortOrder": 0
+          }
+        ]
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "externalId": "fb-offer-107ff2215e16",
+      "listingType": "OFFER",
+      "source": {
+        "sourceType": "FACEBOOK",
+        "sourceUrl": "https://www.facebook.com/FortalezaGalle/posts/123456",
+        "importedAt": "2026-06-30T09:15:00+00:00"
+      },
+      "owner": {
+        "businessName": "Fortaleza Boutique Hotel"
+      },
+      "targetRef": "Fortaleza Boutique Hotel",
+      "data": {
+        "listingType": "ACCOMMODATION",
+        "offerType": "EARLY_BIRD",
+        "discount": 15,
+        "startDate": "2026-07-01",
+        "endDate": "2026-08-31"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [
+          "listingId unset - resolve to the target's platform id before submitting (see targetRef)"
+        ]
+      }
+    }
+  ]
+}
