@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "sourceType": "FACEBOOK",
+    "sourceUrl": "https://www.facebook.com/shangrilahotels",
+    "pageName": "Muyenga Hotel",
+    "postTimestamp": "",
+    "imageUrls": [
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/475413536_930767035869176_4985090585574712151_n.jpg?stp=dst-jpg_fb50_s320x320_tt6&_nc_cat=101&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=I32v3g52JTYQ7kNvwFXQoGS&_nc_oc=AdrwVp72uHyAvClyWHlZwb29HsNCMPGWe6aI5R-Zl9Ine9TeHthtX0HIWn38QUAMmNQ&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=yX6ZiMmjf3-tOWiShkIvBw&_nc_ss=7a289&oh=00_AQDyYqidukU7HFKnoZSvxLP5wAa14QPtF1XOXaKIYsiXTA&oe=6A521581",
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/475413536_930767035869176_4985090585574712151_n.jpg?stp=dst-jpg_tt6&cstp=mx1330x2048&ctp=s960x960&_nc_cat=101&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=I32v3g52JTYQ7kNvwFXQoGS&_nc_oc=AdrwVp72uHyAvClyWHlZwb29HsNCMPGWe6aI5R-Zl9Ine9TeHthtX0HIWn38QUAMmNQ&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=yX6ZiMmjf3-tOWiShkIvBw&_nc_ss=7a289&oh=00_AQBFUIvQ9dX7FrEZ-xxFJoM3vdh9DnWnHSdwxE0_DPXJ4Q&oe=6A521581",
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/487207747_973065314972681_7708470470809750343_n.jpg?stp=dst-jpg_tt6&cstp=mx720x720&ctp=s160x160&_nc_cat=111&ccb=1-7&_nc_sid=09d16d&_nc_ohc=Bl2-XJTcaZ8Q7kNvwERuUcV&_nc_oc=AdpI4tJCQ5EMIEtWHwrYBFgoKHWS_6Lvmu-3hB-lv70C2Yxjumwmy7S2kcryi1blGTU&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=yX6ZiMmjf3-tOWiShkIvBw&_nc_ss=7a289&oh=00_AQBfcVJi93sxu1NnyBxq7TRjV5pZh7VasuwqQxO29aQlsA&oe=6A52164F",
+      "https://scontent.fmel12-1.fna.fbcdn.net/v/t39.30808-6/489030829_978061471139732_6866862729274917604_n.jpg?stp=c0.79.720.720a_dst-jpg_tt6&cstp=mx720x720&ctp=s160x160&_nc_cat=105&ccb=1-7&_nc_sid=8a6525&_nc_ohc=shS3Gcxkuy0Q7kNvwG4VO2t&_nc_oc=AdrtlW7PRoVViTZq3mAqoerIZ3qmXuLJKDQr2A1FocwTc9K0LRV_FDqj-InLj3tvgZM&_nc_zt=23&_nc_ht=scontent.fmel12-1.fna&_nc_gid=yX6ZiMmjf3-tOWiShkIvBw&_nc_ss=7a289&oh=00_AQBOUcp5ZeML8P6lxs5L4fxKVxpsUptkOXra89YSg8-OFA&oe=6A51FBEE"
+    ],
+    "detectedLanguage": "en",
+    "importedAt": "2026-07-07T00:13:06.188367+00:00",
+    "status": "DRAFT",
+    "specVersion": "1.0",
+    "summary": {
+      "total": 2,
+      "ok": 0,
+      "with_errors": 2,
+      "with_warnings": 2,
+      "by_type": {
+        "ACCOMMODATION": 1,
+        "OFFER": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "externalId": "fb-shangri-la-hotel-kampala-7b62ab0c5a88",
+      "listingType": "ACCOMMODATION",
+      "source": {
+        "sourceType": "FACEBOOK",
+        "sourceUrl": "https://www.facebook.com/shangrilahotels",
+        "importedAt": "2026-07-07T00:13:06.188367+00:00"
+      },
+      "business": {
+        "name": "Shangri-La Hotel Kampala",
+        "phones": [
+          "0772222623",
+          "0772222610"
+        ],
+        "email": "shangrilahotelkampala@gmail.com",
+        "website": "https://www.shangrilahotelkampala.com"
+      },
+      "offerAppliesTo": null,
+      "data": {
+        "name": "Shangri-La Hotel Kampala",
+        "city": "Kampala",
+        "type": "BOUTIQUE_HOTELS",
+        "description": "Shangri-La Hotel Kampala offers comfortable stays with inclusive services like breakfast, WiFi, and laundry. Guests can also enjoy access to Kampala Club facilities including a swimming pool, gym, massage, and sauna.",
+        "includedGlobal": [
+          "Breakfast",
+          "WiFi internet service",
+          "Laundry services",
+          "Government taxes"
+        ],
+        "amenities": [
+          "Swimming pool",
+          "Gym",
+          "Massage",
+          "Sauna"
+        ],
+        "rooms": [
+          {
+            "name": "Executive Room - Double",
+            "capacityAdults": 2,
+            "included": [
+              "Breakfast",
+              "WiFi internet service",
+              "Laundry services",
+              "Government taxes"
+            ],
+            "images": [
+              {
+                "url": "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/475413536_930767035869176_4985090585574712151_n.jpg?stp=dst-jpg_tt6&cstp=mx1330x2048&ctp=s960x960&_nc_cat=101&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=I32v3g52JTYQ7kNvwFXQoGS&_nc_oc=AdrwVp72uHyAvClyWHlZwb29HsNCMPGWe6aI5R-Zl9Ine9TeHthtX0HIWn38QUAMmNQ&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=yX6ZiMmjf3-tOWiShkIvBw&_nc_ss=7a289&oh=00_AQBFUIvQ9dX7FrEZ-xxFJoM3vdh9DnWnHSdwxE0_DPXJ4Q&oe=6A521581"
+              }
+            ]
+          },
+          {
+            "name": "Executive Room - Single",
+            "capacityAdults": 1,
+            "included": [
+              "Breakfast",
+              "WiFi internet service",
+              "Laundry services",
+              "Government taxes"
+            ],
+            "images": [
+              {
+                "url": "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/475413536_930767035869176_4985090585574712151_n.jpg?stp=dst-jpg_tt6&cstp=mx1330x2048&ctp=s960x960&_nc_cat=101&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=I32v3g52JTYQ7kNvwFXQoGS&_nc_oc=AdrwVp72uHyAvClyWHlZwb29HsNCMPGWe6aI5R-Zl9Ine9TeHthtX0HIWn38QUAMmNQ&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=yX6ZiMmjf3-tOWiShkIvBw&_nc_ss=7a289&oh=00_AQBFUIvQ9dX7FrEZ-xxFJoM3vdh9DnWnHSdwxE0_DPXJ4Q&oe=6A521581"
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/475413536_930767035869176_4985090585574712151_n.jpg?stp=dst-jpg_tt6&cstp=mx1330x2048&ctp=s960x960&_nc_cat=101&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=I32v3g52JTYQ7kNvwFXQoGS&_nc_oc=AdrwVp72uHyAvClyWHlZwb29HsNCMPGWe6aI5R-Zl9Ine9TeHthtX0HIWn38QUAMmNQ&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=yX6ZiMmjf3-tOWiShkIvBw&_nc_ss=7a289&oh=00_AQBFUIvQ9dX7FrEZ-xxFJoM3vdh9DnWnHSdwxE0_DPXJ4Q&oe=6A521581",
+            "alt": "Hotel room with a double bed",
+            "isPrimary": true,
+            "sortOrder": 0
+          }
+        ]
+      },
+      "validation": {
+        "ok": false,
+        "errors": [
+          "address is required"
+        ],
+        "warnings": [
+          "latitude/longitude missing - API requires both; submit after they are filled"
+        ]
+      }
+    },
+    {
+      "externalId": "fb-offer-b827b418181b",
+      "listingType": "OFFER",
+      "source": {
+        "sourceType": "FACEBOOK",
+        "sourceUrl": "https://www.facebook.com/shangrilahotels",
+        "importedAt": "2026-07-07T00:13:06.188367+00:00"
+      },
+      "business": {
+        "name": "Shangri-La Hotel Kampala",
+        "phones": [
+          "0772222623",
+          "0772222610"
+        ],
+        "email": "shangrilahotelkampala@gmail.com",
+        "website": "https://www.shangrilahotelkampala.com"
+      },
+      "offerAppliesTo": "Shangri-La Hotel Kampala",
+      "data": {
+        "offerType": "FLASH",
+        "startDate": "2024-03-07",
+        "endDate": "2024-03-09"
+      },
+      "validation": {
+        "ok": false,
+        "errors": [
+          "listingType is required"
+        ],
+        "warnings": [
+          "listingId unset - resolve to the target's platform id before submitting (see offerAppliesTo)"
+        ]
+      }
+    }
+  ]
+}

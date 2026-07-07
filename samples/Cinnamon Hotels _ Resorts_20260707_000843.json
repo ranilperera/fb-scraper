@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "sourceType": "FACEBOOK",
+    "sourceUrl": "https://www.facebook.com/cinnamonhotels",
+    "pageName": "Cinnamon Hotels & Resorts",
+    "postTimestamp": "",
+    "imageUrls": [
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/560188150_1219520566874596_3614038022074338042_n.jpg?stp=dst-jpg_fb50_s320x320_tt6&_nc_cat=108&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=UY_9CLIV-1AQ7kNvwE-GzyC&_nc_oc=AdrkPcTfByty_J2-dLhp4_UM64fcKj72vSHKJKJe4GKAnB4gFjHuK8dsF0S2jiRJakM&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=rDjMdatof0F4QoOygIHk-A&_nc_ss=7a289&oh=00_AQCxzUk9wI3BcHgMkxI6XwL0Wgn23_SOIPpU_fAZRISeFg&oe=6A521C96",
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/560188150_1219520566874596_3614038022074338042_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s960x960&_nc_cat=108&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=UY_9CLIV-1AQ7kNvwE-GzyC&_nc_oc=AdrkPcTfByty_J2-dLhp4_UM64fcKj72vSHKJKJe4GKAnB4gFjHuK8dsF0S2jiRJakM&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=rDjMdatof0F4QoOygIHk-A&_nc_ss=7a289&oh=00_AQDm7ZLD7kqs1MlSU5xEHMiCdXCj5pwuQe2nM2PAiksjAg&oe=6A521C96",
+      "https://scontent.fmel12-1.fna.fbcdn.net/v/t39.30808-6/658943914_1362565975903387_6147132929458948353_n.jpg?stp=c343.0.1362.1362a_dst-jpg_tt6&cstp=mx1362x1362&ctp=s160x160&_nc_cat=100&ccb=1-7&_nc_sid=4b8012&_nc_ohc=NjkyCW81SuUQ7kNvwHyEMco&_nc_oc=AdrJ-_YJV3fxFJ2DUgM8QueHSZzAulGyJwccahKZotSeTBZSH6oLWB9riySkty5j1Ho&_nc_zt=23&_nc_ht=scontent.fmel12-1.fna&_nc_gid=rDjMdatof0F4QoOygIHk-A&_nc_ss=7a289&oh=00_AQBPXCftUEhzqCoiW-qW6jR7OdK7vJaQP4IkE5kkaTkSuw&oe=6A5212CC",
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/660287191_1362565912570060_8003625283695875025_n.jpg?stp=c343.0.1362.1362a_dst-jpg_tt6&cstp=mx1362x1362&ctp=s160x160&_nc_cat=107&ccb=1-7&_nc_sid=4b8012&_nc_ohc=ghrRBkS_QqwQ7kNvwEGVnu9&_nc_oc=Adr8ekk8IElLXsaQEYjR6yKPdQnISBcwxDBKhrKkftfxjPmuDXVMa2EoSwItiH0hRjQ&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=rDjMdatof0F4QoOygIHk-A&_nc_ss=7a289&oh=00_AQBthfbzyXxqeN3FA3_tiNYeP62Is-ABRQsEqAHDah5z8g&oe=6A52022A"
+    ],
+    "detectedLanguage": "English",
+    "importedAt": "2026-07-07T00:08:43.932863+00:00",
+    "status": "DRAFT",
+    "specVersion": "1.0",
+    "summary": {
+      "total": 1,
+      "ok": 0,
+      "with_errors": 1,
+      "with_warnings": 1,
+      "by_type": {
+        "ACCOMMODATION": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "externalId": "fb-john-keells-group-property-fa58ff5f58a3",
+      "listingType": "ACCOMMODATION",
+      "source": {
+        "sourceType": "FACEBOOK",
+        "sourceUrl": "https://www.facebook.com/cinnamonhotels",
+        "importedAt": "2026-07-07T00:08:43.932863+00:00"
+      },
+      "business": {
+        "name": "John Keells Group",
+        "website": "https://www.keells.com/JKHMT"
+      },
+      "offerAppliesTo": null,
+      "data": {
+        "name": "John Keells Group Property",
+        "city": "",
+        "address": "",
+        "type": "BOUTIQUE_HOTELS",
+        "description": "A serene property, part of the John Keells Group, featuring lush green landscapes and a tranquil atmosphere, as depicted in the accompanying image.",
+        "images": [
+          {
+            "url": "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/560188150_1219520566874596_3614038022074338042_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s960x960&_nc_cat=108&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=UY_9CLIV-1AQ7kNvwE-GzyC&_nc_oc=AdrkPcTfByty_J2-dLhp4_UM64fcKj72vSHKJKJe4GKAnB4gFjHuK8dsF0S2jiRJakM&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=rDjMdatof0F4QoOygIHk-A&_nc_ss=7a289&oh=00_AQDm7ZLD7kqs1MlSU5xEHMiCdXCj5pwuQe2nM2PAiksjAg&oe=6A521C96",
+            "alt": "A couple walking with bicycles on a path within a lush, resort-like property.",
+            "isPrimary": true,
+            "sortOrder": 0
+          }
+        ]
+      },
+      "validation": {
+        "ok": false,
+        "errors": [
+          "city is required",
+          "address is required"
+        ],
+        "warnings": [
+          "latitude/longitude missing - API requires both; submit after they are filled"
+        ]
+      }
+    }
+  ]
+}

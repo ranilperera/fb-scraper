@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "sourceType": "FACEBOOK",
+    "sourceUrl": "https://www.facebook.com/JetwingHotels",
+    "pageName": "Jetwing Hotels",
+    "postTimestamp": "4d",
+    "imageUrls": [
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/474101535_9570710479629237_6086860678775406629_n.jpg?stp=dst-jpg_fb50_s320x320_tt6&_nc_cat=107&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=pPidcWPX5s4Q7kNvwHBtr6r&_nc_oc=AdqJ-DXG9N9F_zUAoZEu2FxzIjIXv6GvgvdWOjAIrZhY08aZZWC4y_e442_W__qoHrU&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=4tEb5j34SjotV0n_TjPNkQ&_nc_ss=7a289&oh=00_AQBWScc9F4UIUVIlBWI-2AYdbbjoRk9QZSCRFi6cZvoI5Q&oe=6A520868",
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/474101535_9570710479629237_6086860678775406629_n.jpg?stp=dst-jpg_tt6&cstp=mx1640x924&ctp=s960x960&_nc_cat=107&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=pPidcWPX5s4Q7kNvwHBtr6r&_nc_oc=AdqJ-DXG9N9F_zUAoZEu2FxzIjIXv6GvgvdWOjAIrZhY08aZZWC4y_e442_W__qoHrU&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=4tEb5j34SjotV0n_TjPNkQ&_nc_ss=7a289&oh=00_AQBuipcwpF1RevKHQJ4Q4FhxMPdwyqgDTpVzGNk8DEg3Yw&oe=6A520868",
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/722635990_1375381194805757_5773254834483993549_n.jpg?stp=c0.89.1080.1080a_dst-jpg_tt6&cstp=mx1080x1080&ctp=s160x160&_nc_cat=103&ccb=1-7&_nc_sid=09d16d&_nc_ohc=U-NpXuP4WGEQ7kNvwFmx9ob&_nc_oc=Adq0pf8S7xA2S8t_E7nSDgi6F8cT3JgVT4HtLqnbxgDlGXH1ccitIiwQV0clBBrvKqo&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=4tEb5j34SjotV0n_TjPNkQ&_nc_ss=7a289&oh=00_AQBLWX1bmf_ude-DfpFYQ_s0g-9PD2b7BU5uH61c9hnikg&oe=6A520F66",
+      "https://scontent.fmel12-1.fna.fbcdn.net/v/t39.30808-6/721104874_1365381415805735_2912670401713246656_n.jpg?stp=c256.0.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s160x160&_nc_cat=106&ccb=1-7&_nc_sid=09d16d&_nc_ohc=szDtXHQcdVAQ7kNvwGxQSoM&_nc_oc=AdpInK5CFCs5tIEaYu9yg-1QkTlf-rn4PbPdt1J5mxHYkEyl7ipEGi4UjB5qGuXTtpQ&_nc_zt=23&_nc_ht=scontent.fmel12-1.fna&_nc_gid=4tEb5j34SjotV0n_TjPNkQ&_nc_ss=7a289&oh=00_AQCGCptd-2VcV0b__cnuquGu6vwa5lUeG1W7_HLQLk3-pg&oe=6A522DD0"
+    ],
+    "detectedLanguage": "English",
+    "importedAt": "2026-07-07T00:08:18.742948+00:00",
+    "status": "DRAFT",
+    "specVersion": "1.0",
+    "summary": {
+      "total": 1,
+      "ok": 0,
+      "with_errors": 1,
+      "with_warnings": 1,
+      "by_type": {
+        "ACCOMMODATION": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "externalId": "fb-jetwing-hoffmann-bungalow-3f244e140653",
+      "listingType": "ACCOMMODATION",
+      "source": {
+        "sourceType": "FACEBOOK",
+        "sourceUrl": "https://www.facebook.com/JetwingHotels",
+        "importedAt": "2026-07-07T00:08:18.742948+00:00"
+      },
+      "business": {
+        "name": "Jetwing Hoffmann Bungalow"
+      },
+      "offerAppliesTo": null,
+      "data": {
+        "name": "Jetwing Hoffmann Bungalow",
+        "city": "Welimada",
+        "type": "BOUTIQUE_HOTELS",
+        "description": "Amidst Welimada's tea-laden hills, Jetwing Hoffmann Bungalow now features a serene new pool, thoughtfully designed for moments of pure relaxation. After a day spent exploring nature's theatre of birdsong and rolling hills cloaked in endless rows of tea, immerse yourself in a calm that feels both rare and familiar. Linger a little longer, float beneath open blue skies, and take in sweeping layers of green that extend beyond the pool's edge. Designed for intentional mornings, sun-dappled afternoons, and restorative moments in between, the pool offers a refreshing new way to experience our upcountry retreat in the central highlands.",
+        "region": "HILL_COUNTRY",
+        "amenities": [
+          "Pool"
+        ],
+        "images": [
+          {
+            "url": "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/474101535_9570710479629237_6086860678775406629_n.jpg?stp=dst-jpg_tt6&cstp=mx1640x924&ctp=s960x960&_nc_cat=107&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=pPidcWPX5s4Q7kNvwHBtr6r&_nc_oc=AdqJ-DXG9N9F_zUAoZEu2FxzIjIXv6GvgvdWOjAIrZhY08aZZWC4y_e442_W__qoHrU&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=4tEb5j34SjotV0n_TjPNkQ&_nc_ss=7a289&oh=00_AQBuipcwpF1RevKHQJ4Q4FhxMPdwyqgDTpVzGNk8DEg3Yw&oe=6A520868",
+            "alt": "Aerial view of Jetwing Hoffmann Bungalow with a new pool overlooking a lake and hills.",
+            "isPrimary": true,
+            "sortOrder": 0
+          }
+        ]
+      },
+      "validation": {
+        "ok": false,
+        "errors": [
+          "address is required"
+        ],
+        "warnings": [
+          "latitude/longitude missing - API requires both; submit after they are filled"
+        ]
+      }
+    }
+  ]
+}

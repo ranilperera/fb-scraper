@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "sourceType": "FACEBOOK",
+    "sourceUrl": "https://www.facebook.com/anantara",
+    "pageName": "Anantara Hotels & Resorts",
+    "postTimestamp": "4d",
+    "imageUrls": [
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/672684176_1374299908075727_8090939017352605963_n.jpg?stp=dst-jpg_fb50_s320x320_tt6&_nc_cat=111&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=Vc-FErqLVyMQ7kNvwFayTxp&_nc_oc=Adqtnz7sc8tD6lfQemRMKg0FxdwwOlC9_huSa6i-lf25oO7NEGT-IFuHL0gw-tjsHUk&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=TMDgYWqOkKZlUf6L37g0ow&_nc_ss=7a289&oh=00_AQDYrQEmHGYTcwxQ_Mb84Xv7nMbKPWngRf12gMs-nsZOjA&oe=6A5207ED",
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/672684176_1374299908075727_8090939017352605963_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x628&ctp=s960x960&_nc_cat=111&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=Vc-FErqLVyMQ7kNvwFayTxp&_nc_oc=Adqtnz7sc8tD6lfQemRMKg0FxdwwOlC9_huSa6i-lf25oO7NEGT-IFuHL0gw-tjsHUk&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=TMDgYWqOkKZlUf6L37g0ow&_nc_ss=7a289&oh=00_AQAazQsV2bSxW9_U_HrKrvyOw98IwxS2GiIq5d5jVsOosw&oe=6A5207ED",
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/732813648_1439183828254001_3235120070634071902_n.jpg?stp=c76.0.788.788a_cp6_dst-jpg_tt6&cstp=mx788x788&ctp=s160x160&_nc_cat=111&ccb=1-7&_nc_sid=09d16d&_nc_ohc=3gR6bs4j7lgQ7kNvwEjcvML&_nc_oc=AdpvIoOWQ87PoAWBqtQlRGFatWsqP1Bn0s1QZ_C6EDJqVeK-hJ76QPtvDOLmT-1bdh0&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=TMDgYWqOkKZlUf6L37g0ow&_nc_ss=7a289&oh=00_AQAavzhrXu0sVGJyBNn30m40z2BSx0pdFGfnMl7-yuy2Bw&oe=6A52294B",
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.99422-6/733890322_1811793676453795_7654698700097708567_n.png?stp=c0.89.1081.1081a_dst-jpg_tt6&cstp=mx1081x1081&ctp=s160x160&_nc_cat=111&ccb=1-7&_nc_sid=09d16d&_nc_ohc=XdIKVGy2oGkQ7kNvwGtQwss&_nc_oc=AdomNR30W1s3gs0XEx0mAlimkszO_b6y2963k4M84XlH6mJgDduBhv6TKKk7IyyCh-o&_nc_zt=14&_nc_ht=scontent.fmel5-1.fna&_nc_gid=TMDgYWqOkKZlUf6L37g0ow&_nc_ss=7a289&oh=00_AQCXp2symAwIo72Wr_RUefCZhSlQyTFKo0MXIR1un-ObPg&oe=6A521C04"
+    ],
+    "detectedLanguage": "English",
+    "importedAt": "2026-07-07T00:11:42.059101+00:00",
+    "status": "DRAFT",
+    "specVersion": "1.0",
+    "summary": {
+      "total": 1,
+      "ok": 0,
+      "with_errors": 1,
+      "with_warnings": 1,
+      "by_type": {
+        "ACCOMMODATION": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "externalId": "fb-anantara-siam-bangkok-82357b6a269a",
+      "listingType": "ACCOMMODATION",
+      "source": {
+        "sourceType": "FACEBOOK",
+        "sourceUrl": "https://www.facebook.com/anantara",
+        "importedAt": "2026-07-07T00:11:42.059101+00:00"
+      },
+      "business": {
+        "name": "Anantara Siam Bangkok"
+      },
+      "offerAppliesTo": null,
+      "data": {
+        "name": "Anantara Siam Bangkok",
+        "city": "Bangkok",
+        "type": "LUXURY_HOTELS",
+        "description": "Grounded in a shared belief that wellness begins with presence, Anantara Siam Bangkok and Alo Yoga came together to create an evening dedicated to slowing down. Flow & Float invited guests to experience wellness from a different perspective, drifting beneath the stars as the calming vibrations of singing bowls created space to reset, reconnect and simply be present. An evening designed to slow the pace, reconnect with the present, and celebrate wellness in one of Bangkok’s most iconic settings.",
+        "images": [
+          {
+            "url": "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/672684176_1374299908075727_8090939017352605963_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x628&ctp=s960x960&_nc_cat=111&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=Vc-FErqLVyMQ7kNvwFayTxp&_nc_oc=Adqtnz7sc8tD6lfQemRMKg0FxdwwOlC9_huSa6i-lf25oO7NEGT-IFuHL0gw-tjsHUk&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=TMDgYWqOkKZlUf6L37g0ow&_nc_ss=7a289&oh=00_AQAazQsV2bSxW9_U_HrKrvyOw98IwxS2GiIq5d5jVsOosw&oe=6A5207ED",
+            "alt": "Aerial view of a luxury resort with pools and palm trees by the sea, with text 'The Essence of Freedom'",
+            "isPrimary": true,
+            "sortOrder": 0
+          }
+        ]
+      },
+      "validation": {
+        "ok": false,
+        "errors": [
+          "address is required"
+        ],
+        "warnings": [
+          "latitude/longitude missing - API requires both; submit after they are filled"
+        ]
+      }
+    }
+  ]
+}

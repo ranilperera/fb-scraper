@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "sourceType": "FACEBOOK",
+    "sourceUrl": "https://www.facebook.com/amayaresorts",
+    "pageName": "Amaya Resorts & Spas",
+    "postTimestamp": "5d",
+    "imageUrls": [
+      "https://scontent.fmel12-1.fna.fbcdn.net/v/t39.30808-6/500286051_1143076231196741_1719107520366203171_n.jpg?stp=dst-jpg_fb50_s320x320_tt6&_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=F7LqxFSu9w8Q7kNvwEgalLH&_nc_oc=AdpA4AiCMqx67Z43AJxlq0mvUcVGsPU-AkRx-AUX2ZiEyI3DILDYx_YJVnNZUNYQ-AQ&_nc_zt=23&_nc_ht=scontent.fmel12-1.fna&_nc_gid=gqtUsLMpkGySBuxvo5mTMw&_nc_ss=7a289&oh=00_AQDgjdTp7npjzdxXbDfDcC1Idd0b8RvzbVvWZgNZUHgaCg&oe=6A520EDE",
+      "https://scontent.fmel12-1.fna.fbcdn.net/v/t39.30808-6/500286051_1143076231196741_1719107520366203171_n.jpg?stp=dst-jpg_tt6&cstp=mx2919x1081&ctp=s960x960&_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=F7LqxFSu9w8Q7kNvwEgalLH&_nc_oc=AdpA4AiCMqx67Z43AJxlq0mvUcVGsPU-AkRx-AUX2ZiEyI3DILDYx_YJVnNZUNYQ-AQ&_nc_zt=23&_nc_ht=scontent.fmel12-1.fna&_nc_gid=gqtUsLMpkGySBuxvo5mTMw&_nc_ss=7a289&oh=00_AQCb1Wfx2Ezpft6oSE_6UYMHDWMsGrqp14oI3snumHmW-g&oe=6A520EDE",
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/731211257_1504869125017448_3869194583266921094_n.jpg?stp=c366.0.941.941a_dst-jpg_tt6&cstp=mx941x941&ctp=s160x160&_nc_cat=101&ccb=1-7&_nc_sid=09d16d&_nc_ohc=5hqIxSU38-kQ7kNvwHX1fno&_nc_oc=AdoDJBlMnyj4U6Z21PRceXDM7jrE0cWsWuGdIAomQ_xq-h3bY89Xwr1LyRwLqJbjCJw&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=gqtUsLMpkGySBuxvo5mTMw&_nc_ss=7a289&oh=00_AQCnzocXY7gPlxqdMjCIPS5jyZTogsYvWkp03ViTt6H7CQ&oe=6A521389",
+      "https://scontent.fmel5-1.fna.fbcdn.net/v/t39.30808-6/730473937_1504869101684117_7237214107311915591_n.jpg?stp=c256.0.1024.1024a_dst-jpg_tt6&cstp=mx1024x1024&ctp=s160x160&_nc_cat=103&ccb=1-7&_nc_sid=09d16d&_nc_ohc=0FV0XYLepAUQ7kNvwFe_LwF&_nc_oc=Adol9gwYs4dfvDYIYLXw7ahItaBrYx5hHVEShpx_on0qdZjKe2zuce1nT0T8FChLiUw&_nc_zt=23&_nc_ht=scontent.fmel5-1.fna&_nc_gid=gqtUsLMpkGySBuxvo5mTMw&_nc_ss=7a289&oh=00_AQDlbN8MR3AcO9UZPVZdX2Y9K0gZlMr8Ahz-RIr_T7jHfw&oe=6A520A39"
+    ],
+    "detectedLanguage": "English",
+    "importedAt": "2026-07-07T00:13:37.449476+00:00",
+    "status": "DRAFT",
+    "specVersion": "1.0",
+    "summary": {
+      "total": 1,
+      "ok": 1,
+      "with_errors": 0,
+      "with_warnings": 0,
+      "by_type": {
+        "FOOD": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "externalId": "fb-organic-oyster-mushroom-farm-to--c225be9e104e",
+      "listingType": "FOOD",
+      "source": {
+        "sourceType": "FACEBOOK",
+        "sourceUrl": "https://www.facebook.com/amayaresorts",
+        "importedAt": "2026-07-07T00:13:37.449476+00:00"
+      },
+      "business": {
+        "name": "Amaya Hills"
+      },
+      "offerAppliesTo": null,
+      "data": {
+        "slug": "organic-oyster-mushroom-farm-to-table-dining-at-amaya-hills",
+        "title": "Organic Oyster Mushroom Farm-to-Table Dining Experience at Amaya Hills",
+        "shortDescription": "Experience a unique farm-to-table dining journey at Amaya Hills, featuring freshly harvested organic oyster mushrooms cultivated on-site and incorporated into daily buffet offerings.",
+        "description": "As part of Amaya Hills' commitment to sustainability and its farm-to-table philosophy, the property has launched an organic oyster mushroom cultivation project. Starting with 50 cultivation bags and expanding to 150, the project now produces approximately 1kg of fresh oyster mushrooms daily, with plans to increase to 2.5kg in the coming months. These freshly harvested mushrooms are integrated into the daily buffet offerings, allowing guests to enjoy a truly sustainable and local dining experience while supporting responsible hospitality and reducing food miles.",
+        "category": "TRADITIONAL_CUISINE",
+        "kind": "DINING",
+        "region": "HILL_COUNTRY"
+      },
+      "validation": {
+        "ok": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}
