@@ -32,8 +32,16 @@
         "sourceUrl": "https://www.facebook.com/FortalezaGalle/posts/123456",
         "importedAt": "2026-06-30T09:15:00+00:00"
       },
-      "owner": {
-        "businessName": "Fortaleza Boutique Hotel"
+      "business": {
+        "name": "Fortaleza Boutique Hotel",
+        "phones": ["+94 91 223 3333"],
+        "email": "stay@fortalezagalle.com",
+        "website": "https://fortalezagalle.com",
+        "address": "12 Church Street, Galle Fort, Galle",
+        "googleMapsUrl": "https://maps.app.goo.gl/example",
+        "coordinates": { "lat": 6.0271, "lng": 80.2170 },
+        "facebook": "https://www.facebook.com/FortalezaGalle",
+        "instagram": "https://www.instagram.com/fortalezagalle"
       },
       "offerAppliesTo": null,
       "data": {
@@ -99,8 +107,16 @@
         "sourceUrl": "https://www.facebook.com/FortalezaGalle/posts/123456",
         "importedAt": "2026-06-30T09:15:00+00:00"
       },
-      "owner": {
-        "businessName": "Fortaleza Boutique Hotel"
+      "business": {
+        "name": "Fortaleza Boutique Hotel",
+        "phones": ["+94 91 223 3333"],
+        "email": "stay@fortalezagalle.com",
+        "website": "https://fortalezagalle.com",
+        "address": "12 Church Street, Galle Fort, Galle",
+        "googleMapsUrl": "https://maps.app.goo.gl/example",
+        "coordinates": { "lat": 6.0271, "lng": 80.2170 },
+        "facebook": "https://www.facebook.com/FortalezaGalle",
+        "instagram": "https://www.instagram.com/fortalezagalle"
       },
       "offerAppliesTo": "Fortaleza Boutique Hotel",
       "data": {

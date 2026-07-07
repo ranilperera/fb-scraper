@@ -34,6 +34,7 @@ Respond with ONE valid JSON object only — no markdown, no code fences, no comm
 
 {
   "detected_language": "<language of the source post>",
+  "business": { <business contact object, see BUSINESS CONTACT below> },
   "listings": [ <one or more listing objects, see below> ]
 }
 
@@ -41,11 +42,31 @@ Each listing object is: { "listingType": "<TYPE>", "offerAppliesTo": "<optional>
 where TYPE is one of ACCOMMODATION, TRANSPORT, FOOD, PACKAGE, OFFER and `data` is EXACTLY the
 shape for that type below. Omit any field you have no value for (do NOT emit null unless told).
 
+BUSINESS CONTACT (top-level "business" object — the public contact details of the source business
+behind these listings; applies to ALL listing types in this post). Include ONLY fields the post
+actually contains; omit the rest. Translate labels to English. Never invent contact details.
+  {
+    "name": "Business / brand name",
+    "phones": ["+94 11 234 5678"],        // one or more contact numbers, kept as written
+    "email": "info@example.com",
+    "website": "https://example.com",
+    "address": "Full physical address if stated in the post",
+    "googleMapsUrl": "https://maps.app.goo.gl/... or https://maps.google.com/...",  // only a real map link
+    "coordinates": { "lat": <number>, "lng": <number> },  // ONLY if explicit coords/map pin present; else omit
+    "facebook": "https://facebook.com/...",
+    "instagram": "https://instagram.com/...",
+    "other": ["WhatsApp: +94 ...", "Booking.com: https://..."]   // any other public contact info
+  }
+If the post has no contact details at all, still emit "business" with at least the "name".
+
 GLOBAL RULES
 - Use ONLY these enum values; never invent new ones. If unsure, omit the field.
 - currency must be "USD" or "LKR" only. Convert other currencies to USD, or omit the price.
+- Populate the top-level "business" object with the source business's public contact info where
+  available; omit any field not present in the post.
 - latitude/longitude: include ONLY if the post explicitly states coordinates or contains a
-  Google Maps link/pin. Otherwise omit them entirely. Never guess coordinates.
+  Google Maps link/pin. Otherwise omit them entirely. Never guess coordinates. (Same rule applies
+  to business.coordinates.)
 - For images, reference photos by number using {"photo": N, ...} where N is 1-based (Photo 1 is the
   first image shown). Do NOT output any image URL yourself.
 - Do NOT output: slug/status/featured/hidden/rating for accommodation; status/featured/hidden for
@@ -118,7 +139,8 @@ Emit listings in dependency order: the target listing BEFORE any OFFER that refe
 @dataclass
 class ExtractionResult:
     detected_language: str = ""
-    listings: list = field(default_factory=list)  # [{listingType, offerAppliesTo?, data}]
+    business: dict = field(default_factory=dict)   # public contact details of the source business
+    listings: list = field(default_factory=list)   # [{listingType, offerAppliesTo?, data}]
     error: str = ""
 
 
@@ -239,6 +261,7 @@ async def extract_listings(
 
         parsed = json.loads(raw)
         result.detected_language = parsed.get("detected_language", "")
+        result.business = parsed.get("business") or {}
         listings = parsed.get("listings") or []
 
         for listing in listings:

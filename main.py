@@ -87,6 +87,13 @@ async def run(url: str, output_dir: Path, max_images: int):
     records = []
     summary = {"total": 0, "ok": 0, "with_errors": 0, "with_warnings": 0, "by_type": {}}
 
+    # Public contact details of the source business, extracted from the post. Applies to every
+    # listing in this post. Satisfies the §5 owner-capture requirement (business.name is the
+    # account-mapping key) and is retained now for the import layer (§11) — it is NOT part of the
+    # platform `data` contract yet, so it lives in the record envelope, not inside `data`.
+    business = dict(extraction.business or {})
+    business.setdefault("name", post.page_name or None)
+
     for listing in extraction.listings:
         ltype = listing.get("listingType", "")
         data = listing.get("data", {})
@@ -103,8 +110,8 @@ async def run(url: str, output_dir: Path, max_images: int):
                 "sourceUrl": url,
                 "importedAt": imported_at,
             },
-            # Real-world owner to be mapped to an account separately (§5 — never invent IDs).
-            "owner": {"businessName": post.page_name or None},
+            # Source business contact details (never invent IDs; account mapping done separately, §5).
+            "business": dict(business),
             # Offers link to their sibling by offerAppliesTo until platform listingIds exist (§8.5/§10).
             "offerAppliesTo": listing.get("offerAppliesTo"),
             "data": data,
